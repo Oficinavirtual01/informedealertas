@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INFORME SAT - Resumen técnico de alertas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+        .header {
+            background-color: #004d99; /* Azul de la Policía de Mendoza */
+            color: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px 8px 0 0;
+            margin: -30px -30px 20px -30px;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+        .section {
+            margin-bottom: 20px;
+            padding: 15px;
+            background-color: #e6f2ff; /* Azul claro */
+            border-radius: 6px;
+            border-left: 5px solid #003366;
+        }
+        .section-title {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #003366;
+            margin-bottom: 10px;
+        }
+        .data-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .data-list li {
+            padding: 5px 0;
+            border-bottom: 1px dashed #ccc;
+        }
+        .data-list li:last-child {
+            border-bottom: none;
+        }
+        .briefing {
+            background-color: #fffacd; /* Amarillo para el briefing */
+            border-left: 5px solid #ffcc00;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 30px;
+        }
+        .briefing h3 {
+            color: #ff9900;
+            margin-top: 0;
+        }
+        .seal {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #004d99;
+        }
+        .seal p {
+            margin: 5px 0;
+            font-size: 0.9em;
+            color: #555;
+            line-height: 1.4;
+        }
+        .seal .main-line {
+            font-weight: bold;
+            color: #003366;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #004d99;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            INFORME SAT – Resumen técnico de alertas
+        </div>
+
+        <div class="section">
+            <div class="section-title">Datos Generales - 28/08/2025</div>
+            <ul class="data-list">
+                <li><span class="highlight">Total de alertas:</span> 11</li>
+                <li><span class="highlight">Total de eventos (sumatoria de Cantidad_eventos):</span> 44</li>
+                <li><span class="highlight">Eventos por alerta (promedio):</span> 4.00</li>
+                <li><span class="highlight">Radio medio (m):</span> 500</li>
+                <li><span class="highlight">Confiabilidad (promedio):</span> 50.2 | máx: 56 | mín: 39</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Distribución por Día</div>
+            <ul class="data-list">
+                <li>- Viernes: 3</li>
+                <li>- Sábado: 3</li>
+                <li>- Lunes: 2</li>
+                <li>- Domingo: 1</li>
+                <li>- Miércoles: 1</li>
+                <li>- Jueves: 1</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Distribución por Ventana horaria</div>
+            <ul class="data-list">
+                <li>- 🌤️ Mañana: 4</li>
+                <li>- 🌆 Noche: 3</li>
+                <li>- ☀️ Tarde: 3</li>
+                <li>- 🌙 Madrugada: 1</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Top comisarías (por cantidad de alertas)</div>
+            <ul class="data-list">
+                <li>- Cria__3: 3</li>
+                <li>- Cria__4: 2</li>
+                <li>- Cria_27: 2</li>
+                <li>- Cria__2: 1</li>
+                <li>- Cria__5: 1</li>
+                <li>- Cria_40: 1</li>
+                <li>- SC_GB: 1</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Top delitos dominantes</div>
+            <ul class="data-list">
+                <li>- Av. Hurto: 4</li>
+                <li>- Av. Robo: 4</li>
+                <li>- Av. Robo Agravado por el uso de arma de Blanca: 1</li>
+                <li>- Av. Robo Agravado: 1</li>
+                <li>- Av. Robo Agravado por el uso de arma de Fuego: 1</li>
+            </ul>
+        </div>
+
+        <div class="briefing">
+            <h3>MINI-BLOQUE OPERATIVO (briefing 90")</h3>
+            <ul class="data-list">
+                <li><span class="highlight">Cuadrantes con más alertas:</span>
+                    <ul>
+                        <li>Comisaria 3 / Capital: 3</li>
+                        <li>Comisaria 4 / Capital: 2</li>
+                        <li>Comisaria 27 / Godoy Cruz: 2</li>
+                        <li>Comisaria 2 / Capital: 1</li>
+                        <li>Comisaria 5 / Capital: 1</li>
+                    </ul>
+                </li>
+                <li><span class="highlight">Franjas dominantes:</span>
+                    <ul>
+                        <li>🌤️ Mañana: 4</li>
+                        <li>🌆 Noche: 3</li>
+                        <li>☀️ Tarde: 3</li>
+                        <li>🌙 Madrugada: 1</li>
+                    </ul>
+                </li>
+                <li><span class="highlight">Zonas destacadas:</span>
+                    <ul>
+                        <li>Fray Inalican 338: 1</li>
+                        <li>Necochea 75: 1</li>
+                        <li>Patricias Mendocinas 605: 1</li>
+                        <li>Rioja 1350: 1</li>
+                        <li>José Federico Moreno 1751: 1</li>
+                    </ul>
+                </li>
+                <li><span class="highlight">Sugerencia táctica principal:</span>
+                    <p>🌤️ Mañana — Refuerzo 08:00–20:00; binomios a pie en ejes comerciales; patrullaje de cobertura en escuelas/bancos; contacto con Ojos en Alerta.</p>
+                </li>
+            </ul>
+        </div>
+
+        <div class="seal">
+            <p class="main-line">OF VIRTUAL DE ANALISIS ESTADISTICO DELICTIVO Y OPERACIONAL</p>
+            <p>JPDS I</p>
+            <p>OF PPAL LIC SEBASTIAN GONZALEZ</p>
+        </div>
+    </div>
+</body>
+</html>
